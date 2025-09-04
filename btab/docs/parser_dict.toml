@@ -1,0 +1,26 @@
+code.idx = 0]
+# first integer position is error type, second is specifier.
+code.0 = [ "OK", ]		
+code.100 = [ "WARNING", ]
+code.110 = [ "SYNTAX WARNING" ]
+code.200 = [ "FAILED" ]
+code.300 = [ "FATAL ERROR" ]
+code.301 = [ "SAFE BREAK" ]
+
+start.idx = 1
+stop.idx = 2
+
+field.idx = 3
+field.0 = "givenname"
+field.1 = "sirname"
+field.2 = "second_names"	# Meaning also 3., 4. and so on
+field.3 = "title"
+field.4 = "infix"		# like "von", "van" and so on
+
+mod.idx = 4			# and following
+mod.0 = false			# NO VALUE. Signifies end of mod row.
+mod.1 = "hidden"		# 1-3 universal mods
+mod.2 = "display"		
+mod.3 = "none_part"
+mod.4 = "title.front"		# title mod. ALWAYS expected. First mod as "0" defaults back to "title.back"
+mod.5 = "title.back"

@@ -1,0 +1,23 @@
+{
+	"position": [ "code", "start", "end", "field", "mod", "mod"  ],
+	"code": {
+		"0": "OK",
+		"1": "ERROR:Invalid element, unknown reason",
+	},
+	"field": {
+		"0": "givenname",
+		"1": "sirname",
+		"2": "other_names",
+		"3": "title",
+		"4": "infix",
+	},
+	"mod": {
+		"0": null,
+		"1": "hidden",
+		"2": "display",
+		"3": "none_part",
+		"4": "font",
+		"5": ""
+	}
+
+}

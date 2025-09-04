@@ -1,0 +1,35 @@
+DEV NOTES
+======================================================================
+
+> For future me:
+> 1-0, 2-0, ... = Topic groups in chronological order.
+> 1-1, 1-2, ... = Inner topic thoughts in chronological order.
+> 1a-1, 1b-1, ... = Insertions between `1-⟨n⟩` and `2-0`
+> 1-1a0, 1-2a0, ... = Insertions between `1-⟨n⟩` and `1-⟨n+1⟩`
+
+2025-09-04
+======================================================================
+
+1-0 :: want to use C for parser. It would be easily doable in Python, but we want to learn stuff, don't we? 
+
+1-1 :: slowly but surely I get more and more the concept of pointers
+
+2-0 :: okay, strings in C, that is really nothing. So, indexing approach:
+
+2-1 :: I will use an array of integers as return for the parsing process.
+
+2-2 :: Every element will have `(<code>, <start>, <end>, <field/type>, <mod>)`. 
+
+> 2a-1 ::. Now I also understand why *Tree-sitter* works this way.
+> 
+> 2a-2 :: It's quite smart. Do not return the thing itself, but return something that will show you, how to identify it. Is this approach also faster from a ressources perspective?
+> 
+> 2a-3 :: Also quite philosophical the reason, we have hour school systems
+
+3-0 :: First I wanted to do only one mod field, but the titles showed me, how stupid it was. But if `mod == 0` it indicates either way *no modification*; so I can use it as an end-marker for modifiers, and then every element can have as many modifiers as I want it to have.
+
+> 3-0a :: See the [parsing dictionary](btab/docs/parse_dict.toml)
+
+3-1 :: Also it will be more flexible for future changes.
+
+4-0 :: Just had the thought: it's not only the `name` field. So, I have to seperate this from the `rest` field. But can use the same approach.
